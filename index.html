@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Final Idle RPG — Dark Fantasy Incremental Adventure</title>
+  <style>
+    :root {
+      --bg: #080917;
+      --card: #12152d;
+      --gold: #f5a623;
+      --cyan: #4dd0e1;
+      --text: #e9ecf5;
+      --muted: #9aa3bd;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+      background: radial-gradient(circle at top, #1a1536 0%, var(--bg) 55%);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    .wrap { max-width: 960px; margin: 0 auto; padding: 36px 20px 64px; }
+    .hero {
+      text-align: center;
+      padding: 40px 24px;
+      background: linear-gradient(160deg, rgba(245,166,35,0.12), rgba(18,21,45,0.92));
+      border: 1px solid rgba(245,166,35,0.35);
+      border-radius: 24px;
+      box-shadow: 0 20px 60px rgba(0,0,0,0.5);
+    }
+    .hero img.logo {
+      width: 132px; height: 132px; border-radius: 28px;
+      border: 2px solid var(--gold);
+      box-shadow: 0 0 30px rgba(245,166,35,0.35);
+      margin-bottom: 18px;
+    }
+    h1 { font-size: 2.3rem; letter-spacing: 1px; color: var(--gold); margin-bottom: 10px; }
+    .tagline { color: var(--muted); max-width: 620px; margin: 0 auto 24px; font-size: 1.05rem; }
+    .cta-row { display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; }
+    .btn {
+      display: inline-block; padding: 12px 22px; border-radius: 12px;
+      text-decoration: none; font-weight: 700; font-size: 0.95rem;
+    }
+    .btn-primary { background: var(--gold); color: #0b0c18; }
+    .btn-outline { border: 1px solid rgba(255,255,255,0.22); color: var(--text); }
+    h2 { color: var(--cyan); font-size: 1.4rem; margin: 44px 0 18px; text-align: center; }
+    .grid {
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 16px;
+    }
+    .card {
+      background: var(--card); border: 1px solid rgba(255,255,255,0.09);
+      border-radius: 16px; padding: 18px;
+    }
+    .card h3 { color: var(--gold); font-size: 1.05rem; margin-bottom: 6px; }
+    .card p { color: var(--muted); font-size: 0.92rem; }
+    .gallery {
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 14px;
+    }
+    .shot {
+      width: 100%; border-radius: 16px;
+      border: 1px solid rgba(255,255,255,0.14);
+      display: block;
+    }
+    footer {
+      margin-top: 52px; padding-top: 24px;
+      border-top: 1px solid rgba(255,255,255,0.1);
+      text-align: center; color: var(--muted); font-size: 0.9rem;
+    }
+    footer a { color: var(--cyan); text-decoration: none; margin: 0 10px; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="hero">
+      <img class="logo" src="images/icon.png" alt="Final Idle RPG Icon" />
+      <h1>FINAL IDLE RPG</h1>
+      <p class="tagline">
+        Forge your hero, conquer dangerous realms, master constellations, craft multi-element relics,
+        and progress even while offline in a deep dark-fantasy incremental RPG.
+      </p>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="#features">Explore Features</a>
+        <a class="btn btn-outline" href="privacy.html">Privacy Policy</a>
+        <a class="btn btn-outline" href="delete-account.html">Account &amp; Data Deletion</a>
+      </div>
+    </header>
+
+    <section id="features">
+      <h2>Key Features</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>Active, Auto &amp; Full AI Modes</h3>
+          <p>Play hands-free with smart town automation or take manual control for bonus movement speed and loot.</p>
+        </div>
+        <div class="card">
+          <h3>Deep Gear, Sets &amp; Gem Lab</h3>
+          <p>Hunt Boss Uniques, socket crafted gems, temper relics, and build custom loadouts across 9 classes.</p>
+        </div>
+        <div class="card">
+          <h3>Prestige, Constellation &amp; Spire</h3>
+          <p>Ascend for Prestige Points, unlock Astral Cascade meditation, climb the Endless Spire, and battle in 4 Crowns PvP.</p>
+        </div>
+        <div class="card">
+          <h3>Cloud Save &amp; Offline Gains</h3>
+          <p>Optional Google or Email login keeps your heroes, rankings, and purchases synced safely across devices.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="screenshots">
+      <h2>In-Game Screenshots</h2>
+      <p style="text-align:center;color:var(--muted);font-size:0.9rem;margin-bottom:14px;">
+        Add your phone screenshots as <code>website/images/screen1.jpg</code> .. <code>screen4.jpg</code> to display them here automatically.
+      </p>
+      <div class="gallery">
+        <img class="shot" src="images/screen1.jpg" alt="World &amp; Exploration" onerror="this.style.display='none'" />
+        <img class="shot" src="images/screen2.jpg" alt="Grand Town Hub" onerror="this.style.display='none'" />
+        <img class="shot" src="images/screen3.jpg" alt="Combat &amp; Bosses" onerror="this.style.display='none'" />
+        <img class="shot" src="images/screen4.jpg" alt="Hero &amp; Constellation" onerror="this.style.display='none'" />
+      </div>
+    </section>
+
+    <footer>
+      <p>
+        <a href="privacy.html">Privacy Policy</a> •
+        <a href="delete-account.html">Delete Account &amp; Data</a> •
+        <a href="mailto:manugiovis@gmail.com">Support: manugiovis@gmail.com</a>
+      </p>
+      <p style="margin-top:8px;">&copy; 2026 Final Idle RPG (com.manugiovi.finalidlerpg)</p>
+    </footer>
+  </div>
+</body>
+</html>
